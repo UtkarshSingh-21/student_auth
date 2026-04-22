@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd backend && npm install && npm start",
+  "env": {
+    "MONGODB_URI": "mongodb+srv://username:password@cluster.mongodb.net/student-auth",
+    "JWT_SECRET": "your_jwt_secret_key"
+  }
+}
